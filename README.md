@@ -1,3 +1,75 @@
+<!-- SECOURSES:START -->
+<div align="center">
+
+# VisoMaster Classic: Portable AI Face Swap App for Windows
+
+**The first VisoMaster face swap program for images and videos, with a portable SECourses start file and libraries updated for RTX 5000 cards.**
+
+<a href="https://www.patreon.com/posts/121570322"><img src="https://img.shields.io/badge/Patreon-Get%20the%20files-F96854?style=for-the-badge&amp;logo=patreon&amp;logoColor=white" alt="VisoMaster Fusion 1-Click Installer: 0-Shot Face Swap &amp; Deep Fake App"></a>
+<a href="https://furkangozukara.com/apps/visomaster-fusion-1-click-installer-0-shot-face-swap-deep-fake-app/"><img src="https://img.shields.io/badge/Guide-furkangozukara.com-0EA5E9?style=for-the-badge&amp;logo=readthedocs&amp;logoColor=white" alt="Guide on furkangozukara.com"></a>
+<a href="https://www.youtube.com/@SECourses"><img src="https://img.shields.io/badge/YouTube-SECourses-C50C0C?style=for-the-badge&amp;logo=youtube&amp;logoColor=white" alt="SECourses video tutorial on YouTube"></a>
+<a href="https://discord.com/servers/software-engineering-courses-secourses-772774097734074388"><img src="https://img.shields.io/badge/Discord-Community-5865F2?style=for-the-badge&amp;logo=discord&amp;logoColor=white" alt="SECourses Discord community"></a>
+
+</div>
+
+> [!IMPORTANT]
+> **This copy is made for SECourses Patreon members.** Get the 1-click installer, the files and every update from this Patreon post: **[VisoMaster Fusion 1-Click Installer: 0-Shot Face Swap & Deep Fake App](https://www.patreon.com/posts/121570322)**
+>
+> Not a member, or have a question about the SECourses files? Ask me through [the About page of furkangozukara.com](https://furkangozukara.com/about/).
+>
+> Original project: [visomaster/VisoMaster](https://github.com/visomaster/VisoMaster)
+
+VisoMaster is a desktop program that replaces faces in pictures and videos from one source photo. The original project is by the VisoMaster team. This copy is the classic version that our portable Windows start file downloads, with library versions fixed by SECourses in 2025 and 2026.
+
+For new installs we recommend VisoMaster Fusion, the newer version with more features. One Patreon post holds the installers of both, so members can choose. The feature list and older release notes are below.
+
+## What you get
+
+- Portable start file for the classic version, with no Python needed first
+- Face swap in images, videos and from a webcam, with several faces in one shot
+- A model downloader that checks each file and continues after a broken download
+- Updated ONNX Runtime and CUDA packages in `requirements_cu129.txt`
+
+## 📖 Guides on furkangozukara.com
+
+- [VisoMaster Fusion 1-Click Installer: 0-Shot Face Swap & Deep Fake App](https://furkangozukara.com/apps/visomaster-fusion-1-click-installer-0-shot-face-swap-deep-fake-app/): VisoMaster Fusion is a state of the art face swap studio for images, video, webcam and VR180 footage, now with DeepFaceLab DFM model support and TensorRT.
+- [VisoMaster Face Swap Tutorial: 1-Click Install on Windows & Cloud](https://furkangozukara.com/apps/visomaster-face-swap-tutorial-1-click-install-on-windows-cloud/): VisoMaster is a new 0-shot face swap and deepfake app for images and videos with GPU acceleration; the screenshots show how to install and use it.
+- [AI Face Swap App Tutorials: Photos, Videos and Real Time](https://furkangozukara.com/playlists/ai-face-swap-app-tutorials-photos-videos-and-real-time/): Install and use open source AI face swap apps on your PC or a cloud GPU: swap faces in photos and videos, run real-time face swap.
+- [Face Swap, Deepfake and Talking Avatar Apps](https://furkangozukara.com/topics/face-swap/): FaceFusion, VisoMaster, Rope, Roop Unleashed, Deep Live Cam, LivePortrait, FantasyTalking and other face and portrait apps with 1-click installers.
+- [How to Install FaceFusion on Windows, RunPod and Massed Compute (1-Click)](https://furkangozukara.com/guides/facefusion-install-windows-cloud/): FaceFusion install on Windows, RunPod and Massed Compute with 1-click installers, plus requirements, CUDA and cuDNN checks, cloud setup and common error fixes.
+
+## 🧩 Related SECourses apps and posts
+
+- **[FaceFusion 3.5 1-Click Installers: DeepFake App for Windows & Cloud](https://www.patreon.com/posts/103765029)**: FaceFusion 3.5.2 deepfake and face swap app with 1-click installers that now use uv, so installs run up to 100x faster on RunPod and faster on Windows. ([guide](https://furkangozukara.com/apps/facefusion-3-5-1-click-installers-deepfake-app-for-windows-cloud/))
+- **[Deep Live Cam 1-Click Windows Installer: Live Webcam Face Swap](https://www.patreon.com/posts/125826778)**: Deep Live Cam, the viral real-time webcam face swap app, installs with 1 click on Windows; v3 moved to Torch 2.8, CUDA 12.9 and uv for a faster setup. ([guide](https://furkangozukara.com/apps/deep-live-cam-1-click-windows-installer-live-webcam-face-swap/))
+- **[Roop Unleashed 1-Click Installers: Easy Face Swap for Windows & Cloud](https://www.patreon.com/posts/119081500)**: Roop Unleashed is one of the best face swap and deep fake apps; these installers run it on Windows, RunPod and Massed Compute with RTX 5000 series support. ([guide](https://furkangozukara.com/apps/roop-unleashed-1-click-installers-easy-face-swap-for-windows-cloud/))
+
+## ❓ Questions and answers
+
+**Where do I get the classic VisoMaster installer?**
+
+It is attached to the [VisoMaster post on Patreon](https://www.patreon.com/posts/121570322) next to the recommended VisoMaster Fusion installer.
+
+**What is the difference between VisoMaster and VisoMaster Fusion?**
+
+Fusion continues the classic program. It adds DFM models, a job manager, VR180, a denoiser, more restoration options and current libraries.
+
+**Does VisoMaster run on RunPod?**
+
+No. It is a desktop program with its own window, so it needs a cloud PC with a desktop such as Massed Compute.
+
+**The model download failed. What now?**
+
+Run `Windows_Fix_Resume_Model_Download.bat` from the installer zip. It checks the files and downloads only what is missing.
+
+## 🔗 SECourses links
+
+[Patreon](https://www.patreon.com/c/SECourses) · [furkangozukara.com](https://furkangozukara.com/) · [YouTube](https://www.youtube.com/@SECourses) · [Discord](https://discord.com/servers/software-engineering-courses-secourses-772774097734074388) · [Stable Diffusion and generative AI hub](https://github.com/FurkanGozukara/Stable-Diffusion) · [About Dr. Furkan Gözükara](https://furkangozukara.com/about/)
+
+---
+
+<!-- SECOURSES:END -->
+
 # VisoMaster
 
 # 1-Click installers at : https://www.patreon.com/posts/121570322
